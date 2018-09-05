@@ -21,17 +21,17 @@
       <td>not null, indexed, unique</td>
     </tr>
     <tr>
-      <td>name</td>
-      <td>string</td>
-      <td>not null</td>
-    </tr>
-    <tr>
       <td>email</td>
       <td>string</td>
-      <td>not null</td>
+      <td>not null, indexed, unique</td>
     </tr>
     <tr>
       <td>profile_url</td>
+      <td>string</td>
+      <td>not null, indexed, unique</td>
+    </tr>
+    <tr>
+      <td>img_url</td>
       <td>string</td>
       <td>not null</td>
     </tr>
