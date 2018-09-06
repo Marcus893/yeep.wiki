@@ -61,7 +61,9 @@
   <li>index on username, unique: true</li>
   <li>index on session_token, unique: true</li>
 </ul>
-## `photos`
+
+## `reviews`
+
 <table>
   <thead>
     <tr>
@@ -74,25 +76,20 @@
     <tr>
       <td>id</td>
       <td>integer</td>
-      <td>not null, primary key, unique</td>
+      <td>not null, primary key</td>
     </tr>
     <tr>
-      <td>img_url</td>
-      <td>string</td>
+      <td>body</td>
+      <td>text</td>
       <td>not null</td>
     </tr>
     <tr>
-      <td>title</td>
-      <td>string</td>
-      <td>not null</td>
+      <td>author_id</td>
+      <td>integer</td>
+      <td>not null, indexed, foreign key</td>
     </tr>
     <tr>
-      <td>description</td>
-      <td>string</td>
-      <td>not null</td>
-    </tr>
-    <tr>
-      <td>artist_id</td>
+      <td>business_id</td>
       <td>integer</td>
       <td>not null, indexed, foreign key</td>
     </tr>
@@ -111,8 +108,11 @@
 <ul>
   <li>author_id references users</li>
   <li>index on artist_id</li>
+  <li>business_id references businesses</li>
+  <li>index on business_id</li>
 </ul>
-## `follows`
+
+## `business pages`
 <table>
   <thead>
     <tr>
@@ -128,14 +128,53 @@
       <td>not null, primary key</td>
     </tr>
     <tr>
-      <td>follower_id</td>
-      <td>integer</td>
-      <td>not null, indexed, foreign key</td>
+      <td>title</td>
+      <td>string</td>
+      <td>not null</td>
     </tr>
     <tr>
-      <td>followee_id</td>
+      <td>body</td>
+      <td>text</td>
+      <td>not null</td>
+    </tr>
+    <tr>
+      <td>created_at</td>
+      <td>datetime</td>
+      <td>not null</td>
+    </tr>
+    <tr>
+      <td>updated_at</td>
+      <td>string</td>
+      <td>not null</td>
+    </tr>
+  </tbody>
+</table>
+
+## `map`
+
+<table>
+  <thead>
+    <tr>
+      <th>Column</th>
+      <th>Data Type</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>id</td>
       <td>integer</td>
-      <td>not null, indexed, foreign key</td>
+      <td>not null, primary key</td>
+    </tr>
+    <tr>
+      <td>business_id</td>
+      <td>integer</td>
+      <td>not null, indexed, unique</td>
+    </tr>
+    <tr>
+      <td>body</td>
+      <td>text</td>
+      <td>not null</td>
     </tr>
     <tr>
       <td>created_at</td>
@@ -150,10 +189,8 @@
   </tbody>
 </table>
 <ul>
-  <li>follower_id references users</li>
-  <li>follwee_id references users</li>
-  <li>index on follower_id, unique: true</li>
-  <li>index on followee_id, unique: true</li>
+  <li>business_id references users</li>
+  <li>index on business_id, unique: true</li>
 </ul>
   
 
