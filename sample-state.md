@@ -1,8 +1,14 @@
 # Sample State 
 
 {
+***
+
   entities: {
+***
+
     chirps: {
+***
+
       1: {
         id: 1,
         body: "bluebirds like blueberries",
@@ -48,4 +54,3 @@
   },
   session: { currentUserId: 25 }
 }
-***
