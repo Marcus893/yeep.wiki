@@ -182,6 +182,16 @@
       <td>not null</td>
     </tr>
     <tr>
+      <td>phone</td>
+      <td>string</td>
+      <td>not null</td>
+    </tr>
+    <tr>
+      <td>web_url</td>
+      <td>string</td>
+      <td>not null</td>
+    </tr>
+    <tr>
       <td>created_at</td>
       <td>datetime</td>
       <td>not null</td>
