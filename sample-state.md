@@ -38,7 +38,21 @@
         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg",
         profileUrl: "http://ifueo.ifjs.com"
       }
-    }
+    },
+    businesses: {
+      9: {
+        id: 9,
+        title: "Holy Ground",
+        rating: 4,
+        business_info: "Takes Reservations Yes, Delivery No, Take-out Yes, Accepts Credit Cards Yes",
+        hours: "5:30 pm - 1:00 am",
+        body: "2: {
+                     id: 2,
+                     body: "best Mediterranean food in town ",
+                     authorId: 25,
+                     businessId: 83 
+                                    }"
+     }
   },
   ui: {
     loading: true/false
