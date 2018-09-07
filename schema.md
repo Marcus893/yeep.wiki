@@ -133,6 +133,21 @@
       <td>not null</td>
     </tr>
     <tr>
+      <td>rating</td>
+      <td>integer</td>
+      <td>not null, 1 to 5</td>
+    </tr>
+    <tr>
+      <td>business_info</td>
+      <td>text</td>
+      <td>not null</td>
+    </tr>
+    <tr>
+      <td>hours</td>
+      <td>text</td>
+      <td>not null</td>
+    </tr>
+    <tr>
       <td>body</td>
       <td>text</td>
       <td>not null</td>
