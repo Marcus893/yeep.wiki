@@ -27,3 +27,8 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `ReviewShow`
   * `/reviews/:reviewId/edit`
     * `ReviewForm`
+  * `/businesses`
+    * `BusinessIndex`
+      * `BusinessIndexItem`
+  * `/businesses/:businessId`
+    * `BusinessShow`
