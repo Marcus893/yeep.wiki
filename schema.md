@@ -112,7 +112,7 @@
   <li>index on business_id</li>
 </ul>
 
-## `business pages`
+## `businesses`
 <table>
   <thead>
     <tr>
