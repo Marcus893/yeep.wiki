@@ -43,6 +43,7 @@
       9: {
         id: 9,
         title: "Holy Ground",
+        reviewIds: [9, 54,3,30],
         rating: 4,
         business_info: "Takes Reservations Yes, Delivery No, Take-out Yes, Accepts Credit Cards Yes",
         hours: "5:30 pm - 1:00 am",
@@ -55,7 +56,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    reviewForm: ["Review body cannot be blank"],
   },
   session: { currentUserId: 25 }
 }
