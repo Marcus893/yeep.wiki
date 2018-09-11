@@ -133,9 +133,19 @@
       <td>not null</td>
     </tr>
     <tr>
-      <td>rating</td>
+      <td>average_rating</td>
       <td>integer</td>
       <td>not null, 1 to 5</td>
+    </tr>
+    <tr>
+      <td>lat</td>
+      <td>integer</td>
+      <td>not null</td>
+    </tr>
+    <tr>
+      <td>lng</td>
+      <td>integer</td>
+      <td>not null</td>
     </tr>
     <tr>
       <td>business_info</td>
