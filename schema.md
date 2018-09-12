@@ -118,7 +118,7 @@
       <td>not null, primary key</td>
     </tr>
     <tr>
-      <td>title</td>
+      <td>name</td>
       <td>string</td>
       <td>not null</td>
     </tr>
