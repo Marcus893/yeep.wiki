@@ -36,11 +36,6 @@
       <td>not null, indexed, unique</td>
     </tr>
     <tr>
-      <td>birthday</td>
-      <td>date</td>
-      <td></td>
-    </tr>
-    <tr>
       <td>img_url</td>
       <td>string</td>
       <td></td>
