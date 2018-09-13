@@ -7,13 +7,13 @@ Yeep, a Yelp clone, is a business review application that allows users to public
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (reviewing businesses)
 
-### 3. Reviews/Ratings 
+### 3. Business Page 
+* users can click and see business pages
+
+### 4. Reviews/Ratings  
 * Logged in users can create reviews/ratings
 * Users can view a list reviews/ratings
 * Logged in users can edit existing reviews/ratings
-
-### 4. Business Page 
-* users can click and see business pages
 
 ### 5. Map 
 * Users have a map showing all the locations of relevant businesses nearby on google map
