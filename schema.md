@@ -16,9 +16,29 @@
       <td>not null, primary key</td>
     </tr>
     <tr>
-      <td>username</td>
+      <td>firstname</td>
       <td>string</td>
       <td>not null, indexed, unique</td>
+    </tr>
+    <tr>
+      <td>lastname</td>
+      <td>string</td>
+      <td>not null, indexed, unique</td>
+    </tr>
+    <tr>
+      <td>email</td>
+      <td>string</td>
+      <td>not null, indexed, unique</td>
+    </tr>
+    <tr>
+      <td>zipcode</td>
+      <td>integer</td>
+      <td>not null, indexed, unique</td>
+    </tr>
+    <tr>
+      <td>birthday</td>
+      <td>date</td>
+      <td></td>
     </tr>
     <tr>
       <td>img_url</td>
